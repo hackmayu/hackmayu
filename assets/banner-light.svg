@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Mayur Jalan. Hardware, software and machine learning. ECE 2027, BIT Mesra, Ranchi.">
+<style>.s{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}.m{font-family:ui-monospace,'SF Mono',Consolas,Menlo,monospace}
+.cur{animation:sweep 9s linear infinite}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(450px)}}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="318" rx="14" fill="#f6f8fb" stroke="#d5dce6" stroke-width="2"/>
+<text class="s" x="56" y="142" font-size="78" font-weight="700" letter-spacing="-2" fill="#10151c">Mayur Jalan</text>
+<text class="s" x="60" y="194" font-size="29" fill="#10151c">Hardware, software and machine learning</text>
+<text class="s" x="60" y="236" font-size="24" fill="#55606e">ECE 2027, BIT Mesra, Ranchi</text>
+<path d="M700 44V276" stroke="#d5dce6"/>
+<path d="M750 44V276" stroke="#d5dce6"/>
+<path d="M800 44V276" stroke="#d5dce6"/>
+<path d="M850 44V276" stroke="#d5dce6"/>
+<path d="M900 44V276" stroke="#d5dce6"/>
+<path d="M950 44V276" stroke="#d5dce6"/>
+<path d="M1000 44V276" stroke="#d5dce6"/>
+<path d="M1050 44V276" stroke="#d5dce6"/>
+<path d="M1100 44V276" stroke="#d5dce6"/>
+<path d="M1150 44V276" stroke="#d5dce6"/>
+<text class="m" x="680" y="82" font-size="20" text-anchor="end" fill="#55606e">clk</text><path d="M700 88V60H725V88H750V60H775V88H800V60H825V88H850V60H875V88H900V60H925V88H950V60H975V88H1000V60H1025V88H1050V60H1075V88H1100V60H1125V88H1150" fill="none" stroke="#2b6bf0" stroke-width="2.5"/>
+<text class="m" x="680" y="140.0" font-size="20" text-anchor="end" fill="#55606e">hw</text>
+<path d="M700 133.0L708 114H842L850 133.0L842 152H708Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="775.0" y="140.0" font-size="21" text-anchor="middle" fill="#1b3f8f">RTL</text>
+<path d="M850 133.0L858 114H992L1000 133.0L992 152H858Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="925.0" y="140.0" font-size="21" text-anchor="middle" fill="#1b3f8f">RISC-V</text>
+<path d="M1000 133.0L1008 114H1142L1150 133.0L1142 152H1008Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="1075.0" y="140.0" font-size="21" text-anchor="middle" fill="#1b3f8f">RTOS</text>
+<text class="m" x="680" y="194.0" font-size="20" text-anchor="end" fill="#55606e">sw</text>
+<path d="M700 187.0H750" stroke="#2b6bf0" stroke-width="2.5"/>
+<path d="M1050 187.0H1150" stroke="#2b6bf0" stroke-width="2.5"/>
+<path d="M750 187.0L758 168H892L900 187.0L892 206H758Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="825.0" y="194.0" font-size="21" text-anchor="middle" fill="#1b3f8f">React</text>
+<path d="M900 187.0L908 168H1042L1050 187.0L1042 206H908Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="975.0" y="194.0" font-size="21" text-anchor="middle" fill="#1b3f8f">FastAPI</text>
+<text class="m" x="680" y="248.0" font-size="20" text-anchor="end" fill="#55606e">ml</text>
+<path d="M700 241.0H800" stroke="#2b6bf0" stroke-width="2.5"/>
+<path d="M1100 241.0H1150" stroke="#2b6bf0" stroke-width="2.5"/>
+<path d="M800 241.0L808 222H942L950 241.0L942 260H808Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="875.0" y="248.0" font-size="21" text-anchor="middle" fill="#1b3f8f">PyTorch</text>
+<path d="M950 241.0L958 222H1092L1100 241.0L1092 260H958Z" fill="#dfe9ff" stroke="#2b6bf0" stroke-width="2"/><text class="m" x="1025.0" y="248.0" font-size="21" text-anchor="middle" fill="#1b3f8f">Causal</text>
+<path class="cur" d="M700 44V276" stroke="#10151c" stroke-width="2" opacity=".55"/></svg>
